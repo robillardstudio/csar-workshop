@@ -3,7 +3,7 @@
 **Gaëtan Robillard** · Computational Semiotics Lab · 2026
 
 ![screenshot](csar-gif-1-2.gif)
-*csar workshop — example 1*
+*csar workshop — getting started. Youtube full demo (https://youtu.be/lGLiWPadutk)[https://youtu.be/lGLiWPadutk].*
 
 ---
 
